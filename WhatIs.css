@@ -1,0 +1,35 @@
+.whatis{
+  height:100vh;
+  background:#0b0b0b;
+  color:white;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  padding:40px;
+  font-size: larger;
+}
+
+.whatis h1{
+  color:#00ffff;
+  margin-bottom:20px;
+  font-size: 40px;
+}
+
+.whatis p{
+  max-width:700px;
+  margin:10px;
+  line-height:1.6;
+}
+#hmbtn{ margin: 20px;
+    padding: 20px;
+    width: 150px;
+     cursor: pointer;
+   
+}
+#hmbtn:hover{
+    box-shadow: 0 0 10px #F8FF00, 0 0 10px #F8FF00;
+}

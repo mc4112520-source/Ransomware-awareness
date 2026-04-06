@@ -1,0 +1,63 @@
+.awareness{
+  min-height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+
+  text-align:center;
+  padding:0px;
+
+  color:white;
+
+  
+  background: linear-gradient(
+    135deg,
+    #0f2027,
+    #203a43,
+    #2c5364
+  );
+}
+#aw{
+  font-size: 40px;
+}
+
+.awareness h1{
+  color:#00ffff;
+  margin-bottom:20px;
+  text-shadow:0 0 10px #00ffff;
+  font-size: 30px;
+}
+
+
+#head{
+    font-size:20px ;
+    color: rgb(188, 255, 63);
+}
+
+.awareness li{
+  margin:10px 0;
+  font-size: 20px;
+}
+.awareness ul{
+  margin-top:20px;
+  text-align:left;
+  background:rgba(255,255,255,0.05);
+  padding:20px 30px;
+  border-radius:10px;
+}
+
+.awareness li{
+  margin:10px 0;
+}
+
+.awareness button{
+  margin-bottom: 10px;
+  padding:10px 25px;
+  border:none;
+  cursor:pointer;
+}
+.awareness button:hover{
+box-shadow: 0 0 10px #39d6f6, 0 0 10px #2db1ea;
+}

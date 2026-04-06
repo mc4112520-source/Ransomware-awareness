@@ -1,0 +1,56 @@
+.payment{
+  height:100vh;
+  background:black;
+  color:red;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background-image: url(pay.png);
+  background-size: cover;
+  text-align:center;
+}
+#req{
+  font-size: 50px;
+}
+
+.wallet{ border: solid 5px yellow;
+  background-color:rgba(255,255,255,0.05);
+  height: 300px;
+  width: 315px;
+  color: #68f81b;
+text-shadow: 0 0 5px #76f94b, 0 0 10px #73f250;
+  display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(qr.jpeg);
+    background-size: cover;
+    font-size: 30px;
+
+}
+
+
+.code{
+  color:white;
+  font-family:monospace;
+}
+
+#paybtn{
+  background-color: #F8FF00;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  
+}
+
+#paybtn{
+    margin-top: 50px;
+    padding: 20px;
+}
+#paybtn:hover{
+box-shadow: 0 0 10px #F8FF00, 0 0 10px #F8FF00;
+}

@@ -1,0 +1,116 @@
+    .attack{
+  height:100vh;
+  background:black;
+  color:red;
+  
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  font-family: monospace;
+  padding-bottom: 80px;
+}
+
+
+.attack h1{
+  font-size:75px;
+  margin-bottom:20px;
+
+  text-shadow:
+    0 0 5px white,
+    0 0 10px white,
+    0 0 15px white;
+    padding-bottom: 80px;
+    
+}
+.waiting{
+  background:
+  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url("honted.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+
+.attack p{
+  font-size:40px;
+  margin:10px 0;
+  padding-bottom: 80px;
+  text-shadow:
+    0 0 5px white,
+    0 0 10px white,
+    0 0 15px white;
+
+}
+.attack h3{
+  font-size:20px;
+  margin:10px 0;
+  padding-bottom: 80px;
+  }
+
+.attack h2{
+  font-size:50px;
+  margin-top:20px;
+  
+
+  text-shadow:
+    0 0 5px white,
+    0 0 5px white;
+}
+
+
+.attack button{
+  margin-top:30px;
+  padding:15px 40px;
+
+  background:red;
+  color:white;
+
+  border:none;
+  border-radius:6px;
+
+  cursor:pointer;
+  transition:0.3s;
+  margin-top: 500px;
+  position: fixed;
+}
+
+
+.attack button:hover{
+  background:white;
+  color:red;
+
+  box-shadow:
+    0 0 10px red,
+    0 0 30px red;
+}
+.flash{
+  animation: blink 0.5s infinite;
+}
+
+@keyframes blink{
+  0%{
+    background:black;
+  }
+  50%{
+    background:red;
+  }
+  100%{
+    background:black;
+  }
+}
+#lock{
+  position: fixed;
+  font-size: 100px;
+  color: azure;
+  text-shadow: 
+  0 0 5px red,
+    0 0 15px red,
+    0 0 20px red;
+
+  
+}
